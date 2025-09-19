@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Velas & Eventos — Metodologías Ágiles y Front‑end</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">🕯️</div>
+        <div>
+          <h1>Velas & Eventos</h1>
+          <p class="subtitle">Metodologías ágiles y front‑end para tu emprendimiento</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#metodologias">Metodologías</a>
+        <a href="#frameworks">Frameworks</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Cómo lanzar y escalar el sitio web de tu emprendimiento de velas para eventos</h2>
+        <p>Resumen práctico: qué metodologías ágiles aplicar y qué frameworks front‑end elegir para ir rápido, probar y vender.</p>
+        <div class="cta">
+          <a class="button primary" href="#roadmap">Ver roadmap</a>
+          <a class="button" href="#frameworks">Frameworks recomendados</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>Meta rápida</h3>
+        <p>Crear una landing que convierta, tienda sencilla y sistema de reservas para eventos (MVP en 2–4 semanas).</p>
+        <ul class="meta-list">
+          <li><strong>Tiempo objetivo:</strong> 2–4 semanas</li>
+          <li><strong>Prioridad:</strong> Ventas & Reservas</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="metodologias" class="panel">
+      <h3>Metodologías ágiles recomendadas</h3>
+      <div class="grid-3">
+        <article class="card">
+          <h4>Scrum (para iterar con equipo)</h4>
+          <p>Ideal si tienes equipo (diseño + dev + marketing). Sprints de 1–2 semanas, reuniones diarias cortas y demos al final de cada sprint.</p>
+        </article>
+        <article class="card">
+          <h4>Kanban (flujo continuo)</h4>
+          <p>Perfecto para una sola persona o equipo pequeño. Visualiza el flujo: Ideas → En progreso → Revisión → Hecho.</p>
+        </article>
+        <article class="card">
+          <h4>Lean / Build‑Measure‑Learn</h4>
+          <p>Construye el MVP, mide con métricas simples (conversiones, mensajes) y aprende. Útil para validar fragancias y demanda.</p>
+        </article>
+      </div>
+
+      <div class="tips card">
+        <h4>Buenas prácticas</h4>
+        <ul>
+          <li>Define hipótesis para cada experimento (ej: “fotos profesionales aumentan reservas 20%”).</li>
+          <li>Itera rápido: lanza versiones simplificadas y recoge feedback.</li>
+          <li>Herramientas: Trello/Notion, Google Analytics, Hotjar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="frameworks" class="panel">
+      <h3>Frameworks y librerías front‑end</h3>
+      <div class="grid-3">
+        <article class="card">
+          <h4>React + Next.js (recomendado)</h4>
+          <p>Gran ecosistema, SSR/SSG para SEO y fácil integración con pagos y CMS.</p>
+        </article>
+        <article class="card">
+          <h4>Vue + Nuxt</h4>
+          <p>Ergonomía y curva moderada. Buena opción si prefieres sintaxis declarativa.</p>
+        </article>
+        <article class="card">
+          <h4>Svelte / SvelteKit</h4>
+          <p>Muy rápido y moderno. Bundles pequeños para landing ultra‑rápidas.</p>
+        </article>
+      </div>
+
+      <div class="grid-2 mt-16">
+        <div class="card">
+          <h5>UI & CSS</h5>
+          <p>Usa Tailwind CSS para estilos rápidos y responsive. Alternativa: Bootstrap para componentes listos.</p>
+        </div>
+        <div class="card">
+          <h5>CMS</h5>
+          <p>Sanity, Contentful o Strapi para gestionar fotos y descripciones sin redeploy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="panel">
+      <h3>Roadmap sugerido (MVP → 3 meses)</h3>
+      <ol class="roadmap">
+        <li><strong>Semana 1–2:</strong> Landing + formulario (HTML/JS o Next.js). Medir conversiones.</li>
+        <li><strong>Semana 3–4:</strong> Tienda sencilla + pagos (Stripe). Prueba con 10 pedidos.</li>
+        <li><strong>Mes 2:</strong> Reservas para eventos (calendario), integraciones sociales, A/B testing.</li>
+        <li><strong>Mes 3:</strong> Escalar: CMS, automatizar emails y campañas de temporada.</li>
+      </ol>
+    </section>
+
+    <section id="stack" class="panel">
+      <h3>Stack recomendado (rápido)</h3>
+      <div class="grid-3">
+        <div class="card">Frontend: Next.js + React + Tailwind</div>
+        <div class="card">Backend: Serverless (Vercel/Netlify) o Firebase</div>
+        <div class="card">Pagos: Stripe · Emails: SendGrid · CMS: Sanity</div>
+      </div>
+    </section>
+
+    <section id="contacto" class="panel contact">
+      <h3>Contacto</h3>
+      <p>¿Quieres que convierta esto en una página HTML final, o que te deje el repositorio listo para deploy? Escríbeme y lo preparo.</p>
+      <p class="small">Puedes editar este archivo <strong>velas.html</strong> y <strong>styles.css</strong> para personalizar colores, imágenes y textos.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Velas & Eventos — Plan de desarrollo ágil</p>
+    </div>
+  </footer>
+</body>
+</html>
